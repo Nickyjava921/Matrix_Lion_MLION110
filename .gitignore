@@ -1,0 +1,14 @@
+# MATRIX LION MLION110 – CLEAN REPO
+build/
+*.iso
+*.img
+*.squashfs
+*.cpio
+*.tar.*
+linux-*/
+busybox-*/
+rootfs/
+debootstrap/
+*.tmp
+*.log
+.vscode/
